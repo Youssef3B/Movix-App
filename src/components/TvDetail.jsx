@@ -9,7 +9,7 @@ import { Link } from "react-router-dom";
 import SimilarCard from "./SimilarCard";
 import SimilarCardTv from "./SimilarCardTv";
 
-const KEY = "c304bc735c8be64a60b32b0288dd6136";
+const KEY = import.meta.env.VITE_API_KEY;
 
 function TvDetail() {
   const [detailMovie, setDetailMovie] = useState();

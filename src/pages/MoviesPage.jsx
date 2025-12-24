@@ -8,7 +8,7 @@ import { Link } from "react-router-dom";
 import Footer from "../components/Footer";
 
 // Define the KEY constant
-const KEY = "c304bc735c8be64a60b32b0288dd6136";
+const KEY = import.meta.env.VITE_API_KEY;
 const genreId = 80; // Genre ID for "Action"
 
 function MoviesPage() {

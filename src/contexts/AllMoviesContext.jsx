@@ -1,6 +1,6 @@
 import React, { useContext, useEffect, createContext, useState } from "react";
 
-const KEY = "c304bc735c8be64a60b32b0288dd6136";
+const KEY = import.meta.env.VITE_API_KEY;
 
 const AllMoviesContext = createContext();
 

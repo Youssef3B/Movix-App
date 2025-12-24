@@ -4,10 +4,9 @@ import NavBar from "../components/NavBar";
 import { useAllMovies } from "../contexts/AllMoviesContext";
 import styles from "./MoviesPage.module.css";
 import AlltvCard from "../components/AlltvCard";
-import AllMoviesCard from "../components/AllMoviesCard";
 import { Link } from "react-router-dom";
 import Footer from "../components/Footer";
-const KEY = "c304bc735c8be64a60b32b0288dd6136";
+const KEY = import.meta.env.VITE_API_KEY;
 const genreId = 80; // Genre ID for "Action"
 
 function TvPage() {
